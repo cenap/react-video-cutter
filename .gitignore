@@ -29,3 +29,5 @@ coverage/
 
 # TypeScript
 *.tsbuildinfo
+
+tokens.txt
