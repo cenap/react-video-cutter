@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Custom scrollbar for the cuts list */
+.cuts-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cuts-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cuts-list::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 3px;
+}
+
+.cuts-list::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
