@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/4054af93-7e58-4aa1-bc18-5e2a21a93a7f
 
 ## 🚀 Demo
 
-**[Try the live demo →](https://react-video-cutter-demo-jmazbzulu-salihcenap-4139s-projects.vercel.app/)**
+**[Try the live demo →](https://react-video-cutter-demo.vercel.app/)**
 
 Or clone the repo and run it locally:
 
